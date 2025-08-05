@@ -1,0 +1,402 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    width: 1515px;
+    height: 100px;
+}
+.container1{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.links{
+    display: flex;
+    gap: 50px;
+}
+.link{
+    display: flex;
+    align-items: center;
+}
+.linklar{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: #1F1534;
+}
+.linklar:hover{
+    color: black;
+    font-size: 16.5px;
+}
+.img img{
+    margin-left: -550px;
+    margin-top: 25px;
+}
+.img{
+    margin-left: 500px;
+}
+.imgg img{
+    margin-top: 100px;
+}
+.text1{
+font-size: 25px;
+margin-left: 150px;
+}
+.text1 b{
+    font-size: 35px;
+}
+.img2{
+    margin-left: 750px;
+    margin-top: -310px;
+}
+.button{
+    background: #458FF6;
+    width: 165px;
+    height: 49px;
+    border-radius: 25px;
+    display: flex;
+    margin-top: -200px;
+    margin-left: 150px;
+}
+.text{
+    display: flex;
+    align-items: center;
+    margin-left: 33px;
+    color: white;
+}
+.text2 b{
+font-size: 50px;
+margin-left: 650px;
+}
+.imm{
+    margin-top: 450px;
+    margin-left: 700px;
+}
+.container166{
+    margin-bottom: 950px;
+    font-size: 50px;
+}
+.text3 {
+    margin-left: -450px;
+    font-size: 20px;
+    margin-top: -600px;
+}
+.text3 b{
+    font-size: 50px;
+    margin-left: 300px;
+}
+.container3 img{
+    margin-top: 500px;
+}
+.container8{
+    margin-bottom: 150px;
+}
+.im66{
+    margin-bottom: 500px;
+}
+.container9 img{
+    margin-top: -200px;
+}
+.img3{
+    margin-top: -1080px;
+    margin-left: 750px;
+    font-size: 50px;
+}
+
+ .img4{
+    margin-left: 150px;
+    margin-top: -810px;
+}
+.img5{
+    margin-left: 650px;
+    margin-top: -390px;
+}
+.img6{
+    margin-top: 500px;
+}
+.img7{
+    margin-left: 550px;
+    margin-top: -450px;
+}
+.img8{
+    margin-left: 950px;
+    margin-top: -320px;
+}
+.img9{
+    margin-left: 1050px;
+    margin-top: -420px;  
+}
+.img10{
+    margin-left: 150px;
+    margin-top: 100px;
+}
+.img11{
+    margin-left: 230px;
+    margin-top: -400px;
+}
+.img12{
+    margin-left: 550px;
+    margin-top: -320px;
+}
+.img13{
+    margin-left: 630px;
+    margin-top: -400px;
+}
+.img14{
+    margin-left: 950px;
+    margin-top: -300px;
+}
+.img15{
+    margin-left: 1050px;
+    margin-top: -400px;
+}
+.img16 {
+    margin-left: 1250px;
+    margin-bottom: 105px;
+}
+.button2{
+    border: 2px solid blue;
+    width: 165px;
+    height: 49px;
+    border-radius: 25px;
+    display: flex;
+    margin-top: 200px;
+    margin-left: 650px;
+}
+.text2{
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+    color: blue;
+  margin-top: 5px;
+  font-size: 20px;  
+}
+.img17{
+    margin-top: 150px;
+    margin-left: 150px;
+}
+.text9{
+    font-size: 25px;
+    margin-left: 1000px;
+    margin-top: -400px;
+}
+.button3{
+    border: 2px solid blue;
+    width: 165px;
+    height: 49px;
+    border-radius: 25px;
+    display: flex;
+    margin-top: 100px;
+    margin-left: 1000px;
+}
+.text33{
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+    color: blue;
+  margin-top: -5px;
+  font-size: 20px;  
+}
+.text10{
+    margin-left: 150px;
+    margin-top: 250px;
+    font-size:35px ;
+}
+.img18{
+    margin-left: 800px;
+    margin-top: -150px;
+}
+.text11{
+    margin-left: 150px;
+    margin-top: -200px;
+    font-size: 20px;
+}
+.button4{
+    border: 2px solid blue;  width: 165px;
+    height: 49px;
+    border-radius: 25px;
+    display: flex;
+    margin-top: 50px;
+    margin-left: 150px;
+}
+  
+.text12{
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+    color: blue;
+  margin-top: 5px;
+  font-size: 20px;  
+}
+.img19{
+    margin-left: 200px;
+    margin-top: -360px;
+}
+.img20{
+    margin-left: 300px;
+    margin-top: -200px;
+}
+.img21{
+    margin-top:360px;
+    margin-left: 150px;
+}
+.img22{
+    margin-top:-50px;
+    margin-left: 1250px;
+}
+.text13{
+    margin-left: 580px;
+    font-size: 30px;
+    margin-top: -300px;
+    color: white;
+}
+.text13 img{
+    margin-left: 150px;
+    color: white;
+}
+.text14{
+    margin-left: 500px;
+    font-size: 25px;
+    color: white;
+}
+.text15{
+    margin-left: 900px;
+    font-size: 20px;
+    margin-top: -100px;
+    color: white;
+}
+.img23{
+    margin-left: 600px;
+    margin-top: 100px;
+}
+.text16{
+    margin-left: 550px;
+    font-size: 35px;
+}
+.text16 img{
+    margin-left: 150px;
+}
+.img24{
+  margin-left: 150px;  
+}
+.text17{
+    font-size: 20px;
+}
+.img25{
+    margin-left: 580px;
+    margin-top: -445px;
+}
+.text18{
+    
+    font-size: 20px;
+}
+.img26{
+    margin-left: 1000px;
+    margin-top: -430px;
+
+}
+.text19{
+    font-size: 20px;
+} 
+.button5{
+    margin-top: 50px;
+    color: #458FF6;
+}
+.button6{
+    margin-top: 50px;
+    color: #458FF6;
+}
+.button7{
+    margin-top: 50px;
+    color: #458FF6;
+}
+.button8{
+    border: 2px solid blue;  width: 165px;
+    height: 49px;
+    border-radius: 25px;
+    display: flex;
+    margin-top: 50px;
+    margin-left: 650px;
+}
+.text23{
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+    font-size: 20px;
+}
+.imgs{
+    margin-left: 1040px;
+    margin-top: 300px;
+}
+.container7{
+margin-top: -850px;
+}
+.footer{
+    background: #458FF6;
+    height: 400px;
+}
+.imggg img{
+   background-color: white; 
+   width: 200px;
+   height: 50px;
+   margin-top: 100px;
+   margin-left: 140px;
+}
+.text24{
+    margin-top: 50px;
+    margin-left: 140px;
+    font-size: 20px;
+    color: white;
+}
+.text25{
+    margin-left: 140px;
+    font-size: 20px;
+    color: white;
+}
+.linkk{
+    margin-top: -240px;
+    font-size: 20px;
+    margin-left: 590px;
+    list-style: none;
+    color: white;
+}
+.lilili{
+    color: white;
+    font-size: 25px;
+}
+.lili{
+    color: white;
+}
+.linkkk{
+    margin-top: -230px;
+    font-size: 20px;
+    margin-left: 920px;
+    list-style: none;
+    color: white;
+}
+.lilil{
+    color: white;
+    font-size: 25px;
+}
+.lil{
+    color: white;
+}
+.linkkkk{
+    margin-top: -230px;
+    font-size: 20px;
+    margin-left: 1220px;
+    list-style: none;
+    color: white;
+}
+.lililk{
+    color: white;
+    font-size: 25px;
+}
+.lilk{
+    color: white;
+}
